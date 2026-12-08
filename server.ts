@@ -550,7 +550,7 @@ async function startServer() {
           success: true,
           date: targetDate,
           newsItems: liveNews,
-          isFallback: false,
+          isFallback: true,
           notice: 'Fetched today’s live headlines directly from RSS news sources.'
         });
       }
@@ -670,7 +670,7 @@ Ensure strict JSON output structure matching the provided schema.`;
           success: true,
           date: targetDate,
           newsItems: liveNews,
-          isFallback: false,
+          isFallback: true,
           notice: 'Fetched today’s live headlines directly from RSS news sources after the outlet returned an error.'
         });
       } catch (fallbackError: any) {
