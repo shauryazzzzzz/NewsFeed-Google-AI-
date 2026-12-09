@@ -1,4 +1,4 @@
-node_modules/
+ï»¿node_modules/
 build/
 dist/
 coverage/
@@ -7,7 +7,9 @@ coverage/
 .env*
 !.env.example
 
-# Firebase config contains API key — exclude from version control
+# Firebase config contains API key - exclude from version control
 firebase-applet-config.json
 
 nf-out.txt
+
+.claude/worktrees/
