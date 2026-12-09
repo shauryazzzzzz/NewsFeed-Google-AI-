@@ -708,7 +708,7 @@ Ensure strict JSON output structure matching the provided schema.`;
     });
   }
 
-  app.listen(PORT, '0.0.0.0', () => {
+  app.listen(PORT, process.env.HOST || '127.0.0.1', () => {
     console.log(`[Full-stack Server] Operational at http://0.0.0.0:${PORT}`);
   });
 }

@@ -1,13 +1,13 @@
 # Rules.md — NewsFeed Google AI
 > **Project:** `NewsFeed-Google-AI-/` inside `AI side project`
-> **Global infrastructure rules:** See [`../.bob/GLOBAL_RULES.md`](../.bob/GLOBAL_RULES.md) — read that file first.
+> **Global infrastructure rules:** See [`../../.bob/GLOBAL_RULES.md`](../../.bob/GLOBAL_RULES.md) — read that file first.
 > This file contains ONLY rules specific to this project.
 
 ---
 
 ## AGENT STARTUP (This Project)
 
-1. Read `../GLOBAL_RULES.md`.
+1. Read `../../GLOBAL_RULES.md`.
 2. Read this file.
 3. Read `Memory.md` — understand what has already been built.
 4. Read `Architecture.md` — understand the data flow before touching any service.
@@ -31,7 +31,7 @@ AI-curated news feed that aggregates articles from Google Sheets (as master data
 
 ## 3. AI Usage Rules
 
-- Use `../shared/watsonx.js` for all AI calls — do not duplicate the fallback chain.
+- Use `../../shared/watsonx.js` for all AI calls — do not duplicate the fallback chain.
 - AI is used for: article summarization, category classification, headline scoring.
 - Summary prompts: max 200 tokens input, `max_new_tokens=150`, `temperature=0.3`.
 - Classification prompts: max 100 tokens, `max_new_tokens=20`, `temperature=0`.

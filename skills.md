@@ -26,6 +26,13 @@
 - [ ] Firebase security rules not documented in Architecture.md
 - [ ] README only references Gemini — needs update for WatsonX-first chain
 
+## Related Claude-Code Skills
+
+- [`frontend-ui-engineering`](../../.claude/skills/frontend-ui-engineering/SKILL.md) — scalable, maintainable frontend architecture
+- [`ui-styling`](../../.claude/skills/ui-styling/SKILL.md) — accessible UI patterns for the React/Vite frontend
+- [`webapp-testing`](../../.claude/skills/webapp-testing/SKILL.md) — E2E testing for the news-tree UI
+- [`tdd-workflow`](../../.claude/skills/tdd-workflow/SKILL.md) — red-green-refactor loop, relevant to the `test_*.mjs` suite
+
 ## Testing Checklist
 
 - [ ] Run `test_rss.mjs` — RSS fetch must return ≥ 1 article
